@@ -61,6 +61,9 @@ uvicorn app.main:app --port 8000
 # Navigate to frontend
 cd frontend
 
+# Install dependencies
+npm install
+
 # Run Next.js dev server (with webpack flag on Windows)
 npx next dev --webpack --port 3000
 ```
